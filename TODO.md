@@ -9,7 +9,7 @@
 - [ ] **Upload the book PDF.** In Supabase project **ryzon-automation**, go to Storage → `tl-pdfs` (private) and upload each book renamed to exactly `abc-123-shapes-fun-book.pdf` and `find-it-seek-and-find.pdf`. Until it's there, buyers get a "link follows within 24 hours" email and your order alert subject says `[PDF MISSING]`. For new books, add a row to `tl_products` (`slug`, `title`, `pdf_path`).
 - [ ] **Delete 2 test rows in Supabase.** My clean-up deletes timed out. Run: `delete from tl_orders where stripe_session_id = 'cs_test_tinilearners_001'; delete from tl_leads where email = 'test@example.com';`
 - [ ] **Shipping.** Printed books are set to US-only at a flat $5 (test values in `content/products.json` → `shipping`). Confirm countries and rates.
-- [x] **Game.** ABC 123 & Shapes is live at `/play` (first game in each world free) and `/games/abc-123-shapes`. Club members unlock everything with an emailed login link. Its 4 env vars are already set on Netlify.
+- [x] **Game.** ABC 123 & Shapes is built in at `/play` (first game in each world free) and `/games/abc-123-shapes`. Club members unlock everything with an emailed login link. Its 4 env vars are already set on Netlify.
 - [ ] **ElevenLabs licence.** The game's owl voice clips come from ElevenLabs. Selling the game needs a paid ElevenLabs plan that allows commercial use; check your plan.
 - [ ] **Cancelling the Club.** There's no self-serve cancel yet; the copy says to email you. Turn on the Stripe customer portal later if you want parents to cancel themselves.
 - [ ] **Club new releases.** Members get every PDF that exists when they join. Emailing each new release to active members (`tl_members` where status = 'active') isn't automated yet.
