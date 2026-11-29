@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- X-ray film of a hand -->
+  <rect x="8" y="5" width="84" height="90" rx="13" fill="#1D2A52"/>
+  <rect x="12" y="9" width="76" height="82" rx="10" fill="#26386B"/>
+  <g fill="none" stroke="#EAF3FF" stroke-linecap="round" stroke-width="5.2">
+    <!-- forearm -->
+    <path d="M42 92 L44 82 M58 92 L56 82"/>
+    <!-- thumb -->
+    <path d="M38 72 L28 62 M26 59 L21 51 M20 48 L17 42"/>
+    <!-- palm -->
+    <path d="M42 71 L35 50 M47 70 L45 46 M53 70 L55 46 M58 71 L65 51"/>
+    <!-- fingers -->
+    <path d="M34 47 L31 37 M30.5 34 L29 27 M28.5 24 L28 19"/>
+    <path d="M45 43 L44.5 32 M44.3 29 L44 21 M43.8 18 L43.6 12"/>
+    <path d="M55 43 L56 32 M56.2 29 L57 21 M57.2 18 L57.6 13"/>
+    <path d="M66 48 L69 40 M69.6 37 L71.5 31 M72 28 L73 23"/>
+  </g>
+  <!-- wrist bones -->
+  <ellipse cx="50" cy="77" rx="12" ry="6" fill="#EAF3FF"/>
+</svg>

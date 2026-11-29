@@ -5,9 +5,9 @@ const isDev = process.env.NODE_ENV !== "production";
 const csp = [
   "default-src 'self'",
   `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""} https://js.stripe.com`,
-  "style-src 'self' 'unsafe-inline'",
+  "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
   "img-src 'self' data: blob: https://*.stripe.com",
-  "font-src 'self'",
+  "font-src 'self' https://fonts.gstatic.com",
   "connect-src 'self' https://api.stripe.com https://checkout.stripe.com",
   "frame-src https://js.stripe.com https://checkout.stripe.com https://hooks.stripe.com",
   "base-uri 'self'",
@@ -29,7 +29,11 @@ const securityHeaders = [
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   async headers() {
-    return [{ source: "/:path*", headers: securityHeaders }];
+    return [
+      { source: "/:path*", headers: securityHeaders },
+      // The game's offline cache lives at /play/sw.js but controls the /play page.
+      { source: "/play/sw.js", headers: [{ key: "Service-Worker-Allowed", value: "/play" }, { key: "Cache-Control", value: "no-cache" }] },
+    ];
   },
   cacheComponents: true,
   partialPrefetching: true,

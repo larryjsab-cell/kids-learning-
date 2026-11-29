@@ -118,5 +118,41 @@
     "width": 1100,
     "height": 1424,
     "alt": "Back cover: Look, Find and Escape! Puzzle Fun! listing picture hunts, letter and number hunts, Shape Spy, first-letter games and mazes"
+  },
+  "gameHome": {
+    "src": "/games/abc-123-shapes/home.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": "The game's home screen: Ollie the owl says Let's play above five worlds: Letters, Numbers, Shapes, Draw and Play, and Adventures"
+  },
+  "gameTrace": {
+    "src": "/games/abc-123-shapes/trace.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": "Tracing a big letter A with a numbered start dot and arrows, next to an apple picture"
+  },
+  "gameDraw": {
+    "src": "/games/abc-123-shapes/draw.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": "Draw a Cat, step 1: trace a dotted circle from the green start dot"
+  },
+  "gameAdventures": {
+    "src": "/games/abc-123-shapes/adventures.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": "The Adventures world: Race Car Rally, Dig and Build, Blast Off, Color Sort, Count Jar, Volcano Lab, Little Doctor, Firefighter, Garbage Truck and Zoo Sounds"
+  },
+  "gameLetters": {
+    "src": "/games/abc-123-shapes/letters.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": "The Letters world: Trace ABC, Big and Small, Find It, What's Missing, First Sounds and Spell It"
+  },
+  "gameLocked": {
+    "src": "/games/abc-123-shapes/locked.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": "A locked game shows a friendly note for grown-ups to unlock it with the TiniLearners Club"
   }
 }

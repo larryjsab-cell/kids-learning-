@@ -1,0 +1,20 @@
+{
+  "name": "ABC 123 & Shapes by TiniLearners",
+  "short_name": "ABC 123",
+  "description": "Trace, draw, color and play. Learning games for PreK, Kindergarten and 1st grade.",
+  "start_url": "/play",
+  "scope": "/play",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#9BD8FF",
+  "theme_color": "#2B8FE6",
+  "icons": [
+    {
+      "src": "/play/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "id": "/play"
+}

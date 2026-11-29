@@ -120,8 +120,8 @@
     ]
   },
   "membership": {
-    "heading": "One membership, every new book free",
-    "body": "Join the TiniLearners Club and every PDF in the library is yours, including each new release on the day it comes out.",
+    "heading": "One membership: every book and the game",
+    "body": "Join the TiniLearners Club for every PDF in the library, each new release on the day it comes out, and all 28 games in ABC 123 & Shapes.",
     "cta": {
       "label": "Join the Club",
       "href": "/products/abc-123-shapes-fun-book?plan=club#buy"
@@ -154,7 +154,7 @@
       },
       {
         "q": "What does the TiniLearners Club include?",
-        "a": "Members get every PDF in our library, and every new PDF we release is free for members on launch day."
+        "a": "Members get every PDF in our library, every new PDF on launch day, and the full ABC 123 & Shapes game on any phone, tablet or computer."
       },
       {
         "q": "Which age is each book for?",
@@ -165,5 +165,17 @@
         "a": "Yes. Print as many copies as your own family needs, so siblings can each have a turn."
       }
     ]
+  },
+  "game": {
+    "heading": "Now with a game: ABC 123 & Shapes",
+    "body": "The book comes to life. 28 games across 5 worlds, with Ollie the talking owl, stars, stickers and a certificate. It plays in any browser and works offline once added to the home screen.",
+    "points": [
+      "Trace letters, numbers and shapes in school stroke order",
+      "Count, match, spell and solve with Ollie the owl",
+      "10 adventures: race cars, rockets, a volcano lab and more",
+      "Grown-up settings for PreK, K and 1st grade"
+    ],
+    "play": "Play the free games",
+    "more": "See the whole game"
   }
 }

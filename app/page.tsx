@@ -3,6 +3,7 @@ import { Hero } from "@/components/home/Hero";
 import { AgeBands } from "@/components/home/AgeBands";
 import { ProductSpotlight } from "@/components/home/ProductSpotlight";
 import { HowItWorks } from "@/components/home/HowItWorks";
+import { GameBand } from "@/components/home/GameBand";
 import { SkillsChecklist } from "@/components/home/SkillsChecklist";
 import { MembershipBand } from "@/components/ui/MembershipBand";
 import { FreeSample } from "@/components/home/FreeSample";
@@ -25,6 +26,7 @@ export default function HomePage() {
       <Hero />
       <AgeBands />
       <ProductSpotlight />
+      <GameBand />
       <HowItWorks />
       <SkillsChecklist />
       <MembershipBand />

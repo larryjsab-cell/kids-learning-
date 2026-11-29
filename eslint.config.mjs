@@ -14,6 +14,8 @@ const eslintConfig = defineConfig([
     "next-env.d.ts",
     // Deno edge functions are deployed to Supabase, not built by Next.js.
     "supabase/functions/**",
+    // Static files, including the game at public/play, are served as-is.
+    "public/**",
   ]),
 ]);
 

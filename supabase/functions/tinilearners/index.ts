@@ -1,4 +1,4 @@
-// TiniLearners back office. Called only by n8n with the x-tinilearners-token header.
+// TiniLearners back office. Called by n8n and the website's server code with the x-tinilearners-token header.
 // The token is stored in public.tl_config (service-role only), so JWT verification is off.
 // Deployed to Supabase project ryzon-automation (woejhqidgykrcdyktuio) with verify_jwt = false.
 import "jsr:@supabase/functions-js/edge-runtime.d.ts";
@@ -122,7 +122,7 @@ Deno.serve(async (req) => {
 
         if (option === "club") {
           const { error: mErr } = await db.from("tl_members").upsert(
-            { email, stripe_customer_id: row.stripe_customer_id, stripe_subscription_id: row.stripe_subscription_id, status: "active", updated_at: new Date().toISOString() },
+            { email: email.toLowerCase(), stripe_customer_id: row.stripe_customer_id, stripe_subscription_id: row.stripe_subscription_id, status: "active", updated_at: new Date().toISOString() },
             { onConflict: "email" },
           );
           if (mErr) throw mErr;
@@ -136,6 +136,18 @@ Deno.serve(async (req) => {
         const { error } = await db.from("tl_orders").update({ fulfilled_at: new Date().toISOString() }).eq("stripe_session_id", session);
         if (error) throw error;
         return json({ ok: true });
+      }
+
+      case "member_check": {
+        // Used by the website to unlock the game. Members are stored by the email they paid with.
+        const email = str(body.email, 254)?.toLowerCase();
+        if (!email) return json({ error: "email required" }, 422);
+        // Case-insensitive but exact: escape LIKE wildcards so "a_b@x.com" can't match "axb@x.com".
+        const exact = email.replace(/[\\%_]/g, (c) => `\\${c}`);
+        const { data, error } = await db.from("tl_members").select("status").ilike("email", exact).limit(1);
+        if (error) throw error;
+        const status = data?.[0]?.status ?? null;
+        return json({ active: status === "active" || status === "trialing" });
       }
 
       case "member_status": {

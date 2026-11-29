@@ -4,6 +4,7 @@ import { Section } from "@/components/ui/Section";
 import { ButtonLink } from "@/components/ui/Button";
 import { getStripe } from "@/lib/stripe";
 import { featuredProduct, productPath, siteConfig } from "@/lib/content";
+import { PLAY_LOGIN_PATH } from "@/lib/game";
 
 export const metadata: Metadata = {
   title: "Order status",
@@ -16,12 +17,14 @@ async function Status({ searchParams }: { searchParams: Promise<{ session_id?: s
   const stripe = getStripe();
   let status: "complete" | "open" | "unknown" = "unknown";
   let email: string | null = null;
+  let isClub = false;
 
   if (stripe && session_id) {
     try {
       const session = await stripe.checkout.sessions.retrieve(session_id);
       status = session.status === "complete" ? "complete" : session.status === "open" ? "open" : "unknown";
       email = session.customer_details?.email ?? null;
+      isClub = session.metadata?.option === "club";
     } catch {
       status = "unknown";
     }
@@ -34,7 +37,16 @@ async function Status({ searchParams }: { searchParams: Promise<{ session_id?: s
         <p className="mt-6 max-w-prose text-lead">
           We’ve emailed your receipt and download link{email ? ` to ${email}` : ""}. Printed books ship to the address you entered.
         </p>
-        <ButtonLink href="/shop" className="mt-8">Browse more books</ButtonLink>
+        {isClub ? (
+          <>
+            <p className="mt-4 max-w-prose text-lead">
+              Your Club membership also unlocks all 28 games in ABC 123 &amp; Shapes. Log in with the same email to play.
+            </p>
+            <ButtonLink href={PLAY_LOGIN_PATH} className="mt-8">Unlock the game</ButtonLink>
+          </>
+        ) : (
+          <ButtonLink href="/shop" className="mt-8">Browse more books</ButtonLink>
+        )}
       </>
     );
   }

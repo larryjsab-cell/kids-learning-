@@ -11,16 +11,12 @@
   "social": [],
   "nav": [
     {
-      "label": "Shop",
+      "label": "Books",
       "href": "/shop"
     },
     {
-      "label": "ABC, 123 & Shapes",
-      "href": "/products/abc-123-shapes-fun-book"
-    },
-    {
-      "label": "Find It!",
-      "href": "/products/find-it-seek-and-find"
+      "label": "Game",
+      "href": "/games/abc-123-shapes"
     },
     {
       "label": "About",

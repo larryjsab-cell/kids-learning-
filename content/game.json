@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "title": "ABC 123 & Shapes Game | Learning games for ages 3–7",
+    "description": "28 learning games in 5 worlds: trace letters, numbers and shapes, count, spell and explore with Ollie the owl. Play free or unlock all with the Club."
+  },
+  "title": "ABC 123 & Shapes: the game",
+  "tagline": "The book comes to life. Trace, draw, color and play with Ollie the owl.",
+  "summary": "28 learning games for PreK, Kindergarten and 1st grade, based on our ABC, 123 & Shapes Fun Book. It plays in any web browser on a phone, tablet or computer, and you can add it to your home screen to play like an app, even offline.",
+  "highlights": [
+    "Trace every letter, number and shape in school stroke order, with start dots and arrows",
+    "Ollie the owl talks your child through every game",
+    "10 adventures: race cars, digging, rockets, a volcano lab, a little doctor and more",
+    "Stars, a sticker book and a printable Super Star certificate",
+    "Grown-up settings for PreK, K or 1st grade, music, sounds and your child's name",
+    "No ads. Progress is saved on your device only"
+  ],
+  "worlds": {
+    "heading": "5 worlds, 28 games",
+    "intro": "The first game in every world is free to play. Club members unlock everything.",
+    "items": [
+      {
+        "name": "Letters",
+        "color": "coral",
+        "games": [
+          "Trace ABC",
+          "Big & Small",
+          "Find It!",
+          "What's Missing?",
+          "First Sounds",
+          "Spell It"
+        ]
+      },
+      {
+        "name": "Numbers",
+        "color": "primary",
+        "games": [
+          "Trace 123",
+          "Count It!",
+          "Dot Match",
+          "Add It Up"
+        ]
+      },
+      {
+        "name": "Shapes",
+        "color": "accent",
+        "games": [
+          "Trace Shapes",
+          "Find the Shape",
+          "Odd One Out",
+          "What's Next?"
+        ]
+      },
+      {
+        "name": "Draw & Play",
+        "color": "mint",
+        "games": [
+          "Draw Step by Step",
+          "Color Pages",
+          "Free Draw",
+          "Maze Fun"
+        ]
+      },
+      {
+        "name": "Adventures",
+        "color": "primary",
+        "games": [
+          "Race Car Rally",
+          "Dig & Build",
+          "Blast Off!",
+          "Color Sort",
+          "Count Jar",
+          "Volcano Lab",
+          "Little Doctor",
+          "Firefighter",
+          "Garbage Truck",
+          "Zoo Sounds"
+        ]
+      }
+    ]
+  },
+  "screens": {
+    "heading": "See it in action",
+    "items": [
+      "gameTrace",
+      "gameDraw",
+      "gameAdventures"
+    ]
+  },
+  "join": {
+    "heading": "Free to try. Everything with the Club.",
+    "free": {
+      "title": "Free",
+      "points": [
+        "The first game in every world: Trace ABC, Trace 123, Trace Shapes, Draw Step by Step and Race Car Rally",
+        "No sign-up needed"
+      ]
+    },
+    "club": {
+      "title": "TiniLearners Club",
+      "points": [
+        "All 28 games, on every device you log in on",
+        "Every printable book PDF, including new releases",
+        "Cancel any time"
+      ]
+    },
+    "login": "Already a member? Log in to play"
+  },
+  "faq": [
+    {
+      "q": "How do I unlock the full game after joining?",
+      "a": "Go to the game's login page and enter the email you used to join the Club. We email you a link; open it on the device your child plays on and the full game unlocks there for 30 days. Do the same on any other device."
+    },
+    {
+      "q": "Which devices does it work on?",
+      "a": "Any modern web browser on a phone, tablet or computer. On a phone or tablet, open the game and choose Add to Home Screen to play it full screen like an app."
+    },
+    {
+      "q": "Does it work offline?",
+      "a": "Yes. After you've opened it once with an internet connection, the game keeps working offline from your home screen."
+    },
+    {
+      "q": "Which ages is it for?",
+      "a": "PreK, Kindergarten and 1st grade, roughly ages 3 to 7. In the grown-up settings (the gear button) you pick the age level, and the questions follow it."
+    },
+    {
+      "q": "Are there ads or data collection?",
+      "a": "No ads. Stars, stickers and settings are saved on your device only. Signing in uses just the email address you joined the Club with."
+    },
+    {
+      "q": "How do I cancel, and what happens then?",
+      "a": "Email tinilearners@gmail.com and we’ll cancel your Club membership. You keep access until the month you paid for ends; after that the free games stay open and the rest lock again."
+    }
+  ]
+}

@@ -221,6 +221,14 @@
             ]
           },
           {
+            "label": "Full ABC 123 & Shapes game (28 games)",
+            "values": [
+              false,
+              false,
+              true
+            ]
+          },
+          {
             "label": "New PDF releases free",
             "values": [
               false,
@@ -479,6 +487,14 @@
             ]
           },
           {
+            "label": "Full ABC 123 & Shapes game (28 games)",
+            "values": [
+              false,
+              false,
+              true
+            ]
+          },
+          {
             "label": "New PDF releases free",
             "values": [
               false,
@@ -527,14 +543,15 @@
     "name": "TiniLearners Club",
     "price": 9,
     "interval": "month",
-    "summary": "Every PDF in the library, plus each new release the day it comes out.",
+    "summary": "Every PDF in the library, each new release the day it comes out, and the full ABC 123 & Shapes game.",
     "perks": [
       "Every current PDF in the library",
+      "The full ABC 123 & Shapes game: all 28 games",
       "New PDF releases free on launch day",
-      "Cancel any time from your account"
+      "Cancel any time"
     ],
     "id": "club",
     "label": "TiniLearners Club",
-    "detail": "This book and every PDF in the library, plus each new release free."
+    "detail": "This book, every PDF in the library, new releases, and the full ABC 123 & Shapes game."
   }
 }
