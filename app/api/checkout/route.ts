@@ -70,21 +70,6 @@ export async function POST(request: Request) {
       ],
       payment_intent_data: { metadata },
     } satisfies Partial<Stripe.Checkout.SessionCreateParams>);
-
-    if (option === "print") {
-      params.shipping_address_collection = {
-        allowed_countries: product.shipping.countries as Stripe.Checkout.SessionCreateParams.ShippingAddressCollection.AllowedCountry[],
-      };
-      params.shipping_options = [
-        {
-          shipping_rate_data: {
-            type: "fixed_amount",
-            display_name: product.shipping.label,
-            fixed_amount: { amount: Math.round(product.shipping.amount * 100), currency: "usd" },
-          },
-        },
-      ];
-    }
   }
 
   try {

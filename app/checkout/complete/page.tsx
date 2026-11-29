@@ -35,7 +35,7 @@ async function Status({ searchParams }: { searchParams: Promise<{ session_id?: s
       <>
         <h1 className="ruled max-w-prose text-display font-extrabold text-primary">Thank you, you’re all set</h1>
         <p className="mt-6 max-w-prose text-lead">
-          We’ve emailed your receipt and download link{email ? ` to ${email}` : ""}. Printed books ship to the address you entered.
+          We’ve emailed your receipt and download link{email ? ` to ${email}` : ""}.
         </p>
         {isClub ? (
           <>

@@ -67,7 +67,7 @@ export default function AboutPage() {
       <RelatedPages
         links={[
           { href: productPath(featuredProduct.slug), title: `Meet ${featuredProduct.shortTitle}`, body: "Our 90-page letters, numbers and shapes workbook for ages 3–6." },
-          { href: "/shop", title: "Browse the shop", body: "Every book as a PDF or a printed copy." },
+          { href: "/shop", title: "Browse the shop", body: "Every book as an instant printable PDF." },
           { href: "/#free-sample", title: "Get free sample pages", body: "5 pages to print and try tonight." },
         ]}
       />

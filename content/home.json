@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "TiniLearners | Learning books and printables for ages 3–7",
-    "description": "Playful learning books and printable PDFs that teach letters, sounds, numbers and pencil skills from preschool to 1st grade. Download or get them shipped."
+    "description": "Playful learning books and printable PDFs that teach letters, sounds, numbers and pencil skills from preschool to 1st grade, plus a learning game."
   },
   "hero": {
     "headline": "Little hands, big leaps.",
@@ -17,7 +17,7 @@
     },
     "assurances": [
       "PDFs arrive in your inbox instantly",
-      "Printed books ship with the PDF included",
+      "Print pages as often as you like",
       "Made for ages 3 to 7"
     ]
   },
@@ -69,7 +69,7 @@
   },
   "spotlight": {
     "heading": "Our books",
-    "intro": "Two printable workbooks for preschool and kindergarten. Get the PDF, a printed copy, or both with the Club.",
+    "intro": "Two printable workbooks for preschool and kindergarten. Buy a PDF, or get every book and game with the Club.",
     "cta": "See inside"
   },
   "howItWorks": {
@@ -77,11 +77,11 @@
     "steps": [
       {
         "title": "Pick a book or join the Club",
-        "body": "Choose a PDF, a printed book that comes with the PDF, or a membership that unlocks the whole library."
+        "body": "Buy a single PDF, or join the Club for every PDF and every game, now and in the future."
       },
       {
-        "title": "Print it or wait for the mail",
-        "body": "PDFs land in your inbox right after checkout. Printed books ship to your door."
+        "title": "Print it at home",
+        "body": "PDFs land in your inbox right after checkout. Print the pages you need, as often as you like."
       },
       {
         "title": "Learn together for 15 minutes",
@@ -120,8 +120,8 @@
     ]
   },
   "membership": {
-    "heading": "One membership: every book and the game",
-    "body": "Join the TiniLearners Club for every PDF in the library, each new release on the day it comes out, and all 28 games in ABC 123 & Shapes.",
+    "heading": "One membership: every book and every game",
+    "body": "Join the TiniLearners Club for every PDF in the library, every new PDF when it comes out, the full ABC 123 & Shapes game, and every game we make next.",
     "cta": {
       "label": "Join the Club",
       "href": "/products/abc-123-shapes-fun-book?plan=club#buy"
@@ -149,12 +149,12 @@
         "a": "Right after checkout we email you a download link. You can print the pages at home or at a print shop."
       },
       {
-        "q": "What comes with a printed book?",
-        "a": "We ship the printed book to your address and email you the PDF straight away, so you can start before it arrives."
+        "q": "Do you sell printed books?",
+        "a": "Not right now. Every book is a PDF you print at home, so you can print a page again whenever your learner wants another go."
       },
       {
         "q": "What does the TiniLearners Club include?",
-        "a": "Members get every PDF in our library, every new PDF on launch day, and the full ABC 123 & Shapes game on any phone, tablet or computer."
+        "a": "Members get every PDF in our library, every new PDF when it comes out, the full ABC 123 & Shapes game and every future game, on any phone, tablet or computer."
       },
       {
         "q": "Which age is each book for?",

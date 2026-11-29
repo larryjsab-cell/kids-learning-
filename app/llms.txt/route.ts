@@ -9,7 +9,7 @@ export function GET() {
     "## Key facts",
     `- Audience: ${siteConfig.audience}`,
     `- Contact: ${siteConfig.email} (email only; no phone, no physical store)`,
-    "- Formats: PDF download (emailed right after checkout); printed book (shipped, PDF included)",
+    "- Format: printable PDF, emailed right after checkout. Printed books are not sold at the moment.",
     `- Membership: ${membership.name}, ${formatPrice(membership.price)} per ${membership.interval}. ${membership.summary}`,
     "- Free sample pack: 5 pages emailed after signing up on the home page",
     "",

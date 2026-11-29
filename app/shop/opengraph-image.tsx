@@ -5,5 +5,5 @@ export const size = ogSize;
 export const contentType = "image/png";
 
 export default function OgImage() {
-  return ogCard({ title: "Books and printables", subtitle: "Instant PDFs or printed books, for ages 3 to 7" });
+  return ogCard({ title: "Books and printables", subtitle: "Printable PDF workbooks for ages 3 to 7" });
 }

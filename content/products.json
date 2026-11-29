@@ -2,7 +2,6 @@
   "products": [
     {
       "slug": "abc-123-shapes-fun-book",
-      "pricesAreTest": true,
       "title": "ABC, 123 & Shapes Fun Book",
       "shortTitle": "ABC, 123 & Shapes",
       "subtitle": "Trace, draw, color and play your way to letters, numbers and shapes",
@@ -28,16 +27,9 @@
         {
           "id": "pdf",
           "label": "PDF download",
-          "price": 12,
+          "price": 9.99,
           "priceNote": "One-time",
           "detail": "Instant download. Print at home as many times as your family needs."
-        },
-        {
-          "id": "print",
-          "label": "Printed book + PDF",
-          "price": 24,
-          "priceNote": "One-time, plus shipping",
-          "detail": "A printed copy shipped to your door, and the PDF in your inbox today."
         }
       ],
       "tagline": "Over 80 activity pages to get ready for school the fun way.",
@@ -184,7 +176,6 @@
             "label": "ABC, 123 & Shapes PDF (90 pages)",
             "values": [
               true,
-              true,
               true
             ]
           },
@@ -192,22 +183,12 @@
             "label": "PDF arrives by email right away",
             "values": [
               true,
-              true,
               true
-            ]
-          },
-          {
-            "label": "Printed book shipped to you",
-            "values": [
-              false,
-              true,
-              false
             ]
           },
           {
             "label": "Print extra pages at home",
             "values": [
-              true,
               true,
               true
             ]
@@ -216,14 +197,12 @@
             "label": "Every other PDF in the library",
             "values": [
               false,
-              false,
               true
             ]
           },
           {
-            "label": "Full ABC 123 & Shapes game (28 games)",
+            "label": "The ABC 123 & Shapes game (28 games) and future games",
             "values": [
-              false,
               false,
               true
             ]
@@ -231,7 +210,6 @@
           {
             "label": "New PDF releases free",
             "values": [
-              false,
               false,
               true
             ]
@@ -241,7 +219,7 @@
       "faq": [
         {
           "q": "How soon can we start?",
-          "a": "Straight away. The PDF is emailed to you right after checkout, including when you order the printed book."
+          "a": "Straight away. The PDF is emailed to you right after checkout."
         },
         {
           "q": "What paper and printer do I need?",
@@ -256,26 +234,14 @@
           "a": "Yes. The free sample pack has 5 pages from this book: warm-up lines, the letter A, the number 1, the circle and Draw a Cat."
         },
         {
-          "q": "How does shipping work for the printed book?",
-          "a": "Enter your address at checkout. You’ll get the PDF by email while the book is on its way."
-        },
-        {
           "q": "Can I cancel the Club?",
           "a": "Yes. Cancel any time and you won’t be charged again."
         }
       ],
-      "shipping": {
-        "amount": 5,
-        "label": "Standard shipping",
-        "countries": [
-          "US"
-        ]
-      },
       "homeBlurb": "90 pages for preschool and kindergarten. Your child traces every letter from A to Z and numbers 1 to 9, learns 8 shapes, draws 5 pictures step by step, then plays mazes and matching games."
     },
     {
       "slug": "find-it-seek-and-find",
-      "pricesAreTest": true,
       "title": "Find It! Seek & Find Fun Book",
       "shortTitle": "Find It! Seek & Find",
       "subtitle": "Picture hunts, letter and number hunts, and escape mazes",
@@ -302,16 +268,9 @@
         {
           "id": "pdf",
           "label": "PDF download",
-          "price": 12,
+          "price": 9.99,
           "priceNote": "One-time",
           "detail": "Instant download. Print at home as many times as your family needs."
-        },
-        {
-          "id": "print",
-          "label": "Printed book + PDF",
-          "price": 24,
-          "priceNote": "One-time, plus shipping",
-          "detail": "A printed copy shipped to your door, and the PDF in your inbox today."
         }
       ],
       "tagline": "Look, find and escape! Sharp eyes, busy minds.",
@@ -450,7 +409,6 @@
             "label": "Find It! Seek & Find PDF (79 pages)",
             "values": [
               true,
-              true,
               true
             ]
           },
@@ -458,22 +416,12 @@
             "label": "PDF arrives by email right away",
             "values": [
               true,
-              true,
               true
-            ]
-          },
-          {
-            "label": "Printed book shipped to you",
-            "values": [
-              false,
-              true,
-              false
             ]
           },
           {
             "label": "Print extra pages at home",
             "values": [
-              true,
               true,
               true
             ]
@@ -482,14 +430,12 @@
             "label": "Every other PDF in the library",
             "values": [
               false,
-              false,
               true
             ]
           },
           {
-            "label": "Full ABC 123 & Shapes game (28 games)",
+            "label": "The ABC 123 & Shapes game (28 games) and future games",
             "values": [
-              false,
               false,
               true
             ]
@@ -497,7 +443,6 @@
           {
             "label": "New PDF releases free",
             "values": [
-              false,
               false,
               true
             ]
@@ -507,7 +452,7 @@
       "faq": [
         {
           "q": "How soon can we start?",
-          "a": "Straight away. The PDF is emailed to you right after checkout, including when you order the printed book."
+          "a": "Straight away. The PDF is emailed to you right after checkout."
         },
         {
           "q": "What paper and printer do I need?",
@@ -522,36 +467,25 @@
           "a": "Pages get harder as the book goes on. Younger children can start with the letter hunts, Shape Spy and Level 1 mazes, and come back to the harder pages later."
         },
         {
-          "q": "How does shipping work for the printed book?",
-          "a": "Enter your address at checkout. You’ll get the PDF by email while the book is on its way."
-        },
-        {
           "q": "Can I cancel the Club?",
           "a": "Yes. Cancel any time and you won’t be charged again."
         }
-      ],
-      "shipping": {
-        "amount": 5,
-        "label": "Standard shipping",
-        "countries": [
-          "US"
-        ]
-      }
+      ]
     }
   ],
   "membership": {
     "name": "TiniLearners Club",
-    "price": 9,
+    "price": 14.99,
     "interval": "month",
-    "summary": "Every PDF in the library, each new release the day it comes out, and the full ABC 123 & Shapes game.",
+    "summary": "Every PDF in the library, every new PDF when it comes out, and every TiniLearners game, now and in the future.",
     "perks": [
-      "Every current PDF in the library",
+      "Every PDF in the library, including all future books",
       "The full ABC 123 & Shapes game: all 28 games",
-      "New PDF releases free on launch day",
+      "Every new game we release, free",
       "Cancel any time"
     ],
     "id": "club",
     "label": "TiniLearners Club",
-    "detail": "This book, every PDF in the library, new releases, and the full ABC 123 & Shapes game."
+    "detail": "Every PDF, now and in the future, plus the ABC 123 & Shapes game and every future game."
   }
 }

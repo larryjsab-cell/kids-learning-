@@ -40,7 +40,7 @@ function BuyBoxInner({ slug, title, options, initial }: Props & { initial: Purch
   const option = options.find((o) => o.id === selected) ?? options[0];
   const priceLabel = `${fmt(option.price)}${option.recurring ? "/month" : ""}`;
   const cta =
-    option.id === "club" ? `Join the Club for ${priceLabel}` : option.id === "print" ? `Order the book for ${priceLabel}` : `Buy the PDF for ${priceLabel}`;
+    option.id === "club" ? `Join the Club for ${priceLabel}` : `Buy the PDF for ${priceLabel}`;
 
   return (
     <>

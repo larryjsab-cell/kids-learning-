@@ -1,8 +1,8 @@
 import { membership, type Product } from "@/lib/content";
 
-export type PurchaseOption = "pdf" | "print" | "club";
+export type PurchaseOption = "pdf" | "club";
 
-export const PURCHASE_OPTIONS: PurchaseOption[] = ["pdf", "print", "club"];
+export const PURCHASE_OPTIONS: PurchaseOption[] = ["pdf", "club"];
 
 export function isPurchaseOption(v: unknown): v is PurchaseOption {
   return typeof v === "string" && (PURCHASE_OPTIONS as string[]).includes(v);

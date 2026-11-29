@@ -34,7 +34,7 @@ export function ProductSpotlight() {
                 <div className="flex items-baseline justify-between gap-4 px-5 py-4">
                   <dt>
                     <span className="font-semibold">{membership.name}</span>
-                    <span className="block text-small text-primary-soft">Every PDF, including new releases</span>
+                    <span className="block text-small text-primary-soft">Every PDF and every game, now and in the future</span>
                   </dt>
                   <dd className="font-display text-h3 text-accent">
                     {formatPrice(membership.price)}

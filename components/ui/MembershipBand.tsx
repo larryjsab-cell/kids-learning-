@@ -16,7 +16,7 @@ export function MembershipBand({
   return (
     <Section tone="accent" labelledBy="club-title">
       <div className="grid items-center gap-10 lg:grid-cols-12">
-        <div className="lg:col-span-7">
+        <div className="min-w-0 lg:col-span-7">
           <h2 id="club-title" className="text-h2 sm:text-display">{content.heading}</h2>
           <p className="mt-5 max-w-prose text-lead">{content.body}</p>
           <ul className="mt-6 space-y-3">
@@ -31,7 +31,7 @@ export function MembershipBand({
 
         <div className="rounded-xl border-2 border-ink bg-surface p-8 text-center shadow-sticker lg:col-span-5 lg:rotate-2">
           <p className="font-display text-lead font-bold text-primary">{membership.name}</p>
-          <p className="mt-2 font-display text-giant font-extrabold text-ink">
+          <p className="mt-2 font-display text-display-lg font-extrabold tabular-nums text-ink">
             {formatPrice(membership.price)}
           </p>
           <p className="text-muted">per {membership.interval}, cancel any time</p>
