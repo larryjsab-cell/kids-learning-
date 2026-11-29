@@ -5,7 +5,8 @@
 - [ ] **Print policy.** The copy says "print as many copies as your own family needs" (page 3 of the book says "print extra copies of favorite pages"). Confirm the licence terms.
 - [x] **Free sample pack.** `public/samples/tinilearners-free-sample-pack.pdf` holds 5 pages from the book (warm-up lines, A, 1, circle, Draw a Cat). The site offers it straight after sign-up, and n8n emails the link. The link only works once the site is deployed.
 - [x] **Hosting.** Netlify builds from GitHub; every setting in `.env.example` is set on the site.
-- [x] **Stripe (test mode).** Test keys and the webhook signing secret are set on Netlify. Switch to live keys (and a live webhook) when you're ready to take real payments.
+- [ ] **Shared Stripe account.** TiniLearners uses the same Stripe account as Ryzon Automation, so Ryzon's webhook (ryzonautomationllc.com) also receives every TiniLearners payment event. A separate Stripe account for TiniLearners keeps payouts, receipts and webhooks apart.
+- [x] **Stripe (test mode).** Test keys are set on Netlify; the TiniLearners webhook endpoint (we_1UhEkb6UEhu2alsWgXuJ7pKM) was created via the API and its signing secret is set. Switch to live keys (and a live webhook) when you're ready to take real payments.
 - [x] **Book PDFs uploaded** to Supabase `tl-pdfs`. For a new book, upload its PDF there and add a row to `tl_products` (`slug`, `title`, `pdf_path`).
 - [x] **Printed books.** Not sold for now; the print option and shipping were removed. The checkout and n8n code can be brought back from git history.
 - [x] **Game.** ABC 123 & Shapes is built in at `/play` (first game in each world free) and `/games/abc-123-shapes`. Club members unlock everything with an emailed login link. Its 4 env vars are already set on Netlify.
